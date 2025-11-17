@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+        #container {
+            width: 500px;
+            height: auto;
+            padding: 20px 40px;
+            margin: 10px;
+            border: 3px solid grey;
+            border-radius: 20px;
+            box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+            /* padding-bottom: 0px; */
+        }
+
+        #container img {
+            width: 60%;
+            height: 55%;
+            padding: 10px 30px;
+        }
+
+        #container>p:nth-child(3) {
+            color: grey;
+            font-weight: bold;
+        }
+
+        #container>div:nth-child(4) {
+            margin-bottom: -15px;
+
+        }
+
+        #container>p:nth-child(5)>span:nth-child(2) {
+            color: grey;
+            text-decoration: line-through;
+            padding: 5px;
+            /* font-weight: bold; */
+        }
+
+        #container>p:nth-child(5)>span:nth-child(3) {
+            color: rgb(29, 160, 26);
+            padding: 5px;
+            /* font-weight: bold; */
+        }
+
+        #container>p:nth-child(6) {
+            color: rgb(29, 160, 26);
+            font-weight: bold;
+        }
+
+        div button {
+            border: none;
+            border-radius: 20px;
+            padding: 12px;
+            width: 90%;
+            margin: 10px 10px 10px 30px;
+            background-color: rgb(252, 215, 32);
+        }
+
+        div>button:nth-child(8){
+            background-color: rgb(246, 164, 13);
+
+        }
+
+        div>img:nth-child(4) {
+            background-color: green;
+        }
+
+        #rating-div {
+            display: flex;
+            border: 1px solid black;
+            width: fit-content;
+            padding: 1px 8px;
+            /* width: 10px; */
+            height: 30px;
+            padding-bottom: 0;
+            border-radius: 10px;
+            background-color: rgb(33, 163, 33);
+            color: white;
+        }
+
+        h2 {
+            padding: 0%;
+            margin: 0%;
+        }
+
+        #rating-details-div {
+            display: flex;
+
+        }
+
+        #flipcart-assured-logo {
+            height: 20px;
+            margin: -9px;
+
+        }
+        #rating-details-div>p{
+            margin-top: 3px;
+            margin-left: 12px;
+            font-weight: bold;
+            color: grey;
+            font-size: 1.3rem;
+        }
+    </style>
+
+</head>
+
+<body>
+    <div id="container">
+        <img src="https://rukminim2.flixcart.com/image/612/612/xif0q/smartwatch/w/x/h/-original-imahfa7xspmxemvj.jpeg"
+            alt="product img">
+        <h3>SAMSUNG Galaxy Watch6 LTE</h3>
+        <p>Graphite Strap, 44mm</p>
+        <div id="rating-details-div">
+            <div id="rating-div">
+                <h2>4.3 </h2>
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS-iSmZ6ajMRXn0F64y_xveGNk2I-646yFk-n5Mg1ghaWDBop1ld8NOHww3O3_o18r7Bvo&usqp=CAU"
+                    id="star-img" style="height: 20px; width:25px;  padding: 2px; margin: 5%;" alt="star icon">
+            </div>
+            <p>(973)</p>
+            <img src="https://static-assets-web.flixcart.com/fk-p-linchpin-web/fk-cp-zion/img/fa_62673a.png"
+                id="flipcart-assured-logo" style="width: 90px; height: 30px;" alt="assured logo">
+        </div>
+        <p><b>Rs.18,999</b> <span> <b>Rs.41,999 </b></span> <span><b>54% off</b></span></p>
+        <p>Bank Offer</p>
+        <button>Add To Cart</button>
+        <button>Buy Now</button>
+    </div>
+</body>
+
+</html>
